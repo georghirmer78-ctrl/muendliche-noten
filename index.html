@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mündliche Noten</title>
+  <meta name="theme-color" content="#1f4e79">
+  <meta name="description" content="Unterrichtsbeiträge erfassen und mündliche Noten transparent machen.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <a href="#" class="brand" aria-label="Startseite">Mündliche Noten</a>
+    <div class="topbar-right">
+      <a href="#settings" id="syncStatus" class="syncstat off hidden" title="OneDrive-Abgleich">☁</a>
+      <select id="periodSelect" aria-label="Schuljahr und Halbjahr"></select>
+      <a href="#settings" class="iconbtn" aria-label="Einstellungen" title="Einstellungen">⚙</a>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/onedrive.js"></script>
+</body>
+</html>
